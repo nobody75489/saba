@@ -1,0 +1,19 @@
+<div class="product-wrapper">
+
+  @if (products.length === 0) {
+    <p>Loading products...</p>
+  }
+
+  @for (item of products; track item.id) {
+    <div class="product-card">
+      <h2>{{ item.name }}</h2>
+      <p>Price: {{ item.price }} ₾</p>
+      <p>Spiciness: {{ item.spiciness }}</p>
+      <p>Contains nuts: {{ item.nuts }}</p>
+      <img [src]="item.image"  width="150">
+    </div>
+  }
+
+</div>
+
+
